@@ -1,0 +1,1 @@
+﻿{"schema":1,"services":[{"id":"engineering","repository":"https://github.com/tubban1/agent-ready-engineering","mcp":"https://are.world2.co/mcp","status":"existing"},{"id":"enterprise","repository":"https://github.com/tubban1/agent-ready-enterprise","mcp":"https://aent.world2.co/mcp","status":"existing"}],"research_pilots":["education","science"],"portal_status":"not_deployed"}
