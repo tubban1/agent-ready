@@ -1,0 +1,2 @@
+# Portal preview
+Imported from ARE at 02edbcd2f2d4a265bd7dcc79a6b99198f54123df, path docs/research/ecosystem/unified/portal-preview. Original history stays in ARE. Local navigation and pinned links are updated here. This static preview has no authentication, private data, proxy or new MCP service. No custom DNS or production routing change. Noindex remains required.
