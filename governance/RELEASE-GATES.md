@@ -1,0 +1,3 @@
+# Release gates
+The umbrella owns navigation and registration only. ARE owns normative releases and independent scientific review. Domain owners own their authorization/data boundaries. Registry changes require matching portal route, source provenance and CI. Proposed domains cannot advertise production MCP services. Independent reviewers declare conflicts and verify evidence/consent; commercial teams cannot adjudicate their own work.
+A preview may be deployed without changing DNS. Production DNS, canonical aliases, OAuth resource/audience, existing repository names or breaking client changes require explicit approval, real client/tenant tests and rollback plan. No shared credentials or database.
