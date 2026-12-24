@@ -1,21 +1,68 @@
 {
   "schema": 1,
-  "portal_status": "preview_only",
-  "candidate_host": "agentready.world2.co",
+  "portal_status": "public_navigation",
   "source_revision": "02edbcd2f2d4a265bd7dcc79a6b99198f54123df",
   "systems": [
-    {"id":"research","path":"/research/","status":"logical","authority":"ARE research methods"},
-    {"id":"engineering","path":"/engineering/","status":"existing","authority":"ARE"},
-    {"id":"technology","path":"/technology/","status":"logical","authority":"reference implementations"},
-    {"id":"applications","path":"/domains/","status":"logical","authority":"independent domain owners"}
+    {
+      "id": "research",
+      "path": "/research/",
+      "status": "logical",
+      "authority": "ARE research methods"
+    },
+    {
+      "id": "engineering",
+      "path": "/engineering/",
+      "status": "existing",
+      "authority": "ARE"
+    },
+    {
+      "id": "technology",
+      "path": "/technology/",
+      "status": "logical",
+      "authority": "reference implementations"
+    },
+    {
+      "id": "applications",
+      "path": "/domains/",
+      "status": "logical",
+      "authority": "independent domain owners"
+    }
   ],
   "services": [
-    {"id":"engineering","repository":"https://github.com/tubban1/agent-ready-engineering","site":"https://are.world2.co","mcp":"https://are.world2.co/mcp","status":"existing","auth_boundary":"independent"},
-    {"id":"enterprise","repository":"https://github.com/tubban1/agent-ready-enterprise","site":"https://aent.world2.co","mcp":"https://aent.world2.co/mcp","status":"existing","auth_boundary":"independent"}
+    {
+      "id": "engineering",
+      "repository": "https://github.com/tubban1/agent-ready-engineering",
+      "site": "https://are.world2.co",
+      "mcp": "https://are.world2.co/mcp",
+      "status": "existing",
+      "auth_boundary": "independent"
+    },
+    {
+      "id": "enterprise",
+      "repository": "https://github.com/tubban1/agent-ready-enterprise",
+      "site": "https://aent.world2.co",
+      "mcp": "https://aent.world2.co/mcp",
+      "status": "existing",
+      "auth_boundary": "independent"
+    }
   ],
-  "domains":[
-    {"id":"enterprise","path":"/domains/enterprise/","status":"existing","service":"enterprise"},
-    {"id":"education","path":"/domains/education/","status":"research_pilot"},
-    {"id":"science","path":"/domains/science/","status":"research_pilot"}
-  ]
+  "domains": [
+    {
+      "id": "enterprise",
+      "path": "/domains/enterprise/",
+      "status": "existing",
+      "service": "enterprise"
+    },
+    {
+      "id": "education",
+      "path": "/domains/education/",
+      "status": "research_pilot"
+    },
+    {
+      "id": "science",
+      "path": "/domains/science/",
+      "status": "research_pilot"
+    }
+  ],
+  "canonical_host": "agentready.world2.co"
 }

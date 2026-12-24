@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://agentready.world2.co/sitemap.xml
