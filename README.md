@@ -23,6 +23,8 @@ Official public portal: [agentready.world2.co](https://agentready.world2.co).
 
 A capability/task may span documents, systems, people and physical resources; composition is not an enterprise classification. These planning indices do not change ARE's current evidence profiles, declare readiness or confer permission.
 
+- [Local implementation toolkit](toolkit/README.md) — offline inventory/Profile composer, existing task/evidence cards, five synthetic cases. [P1 implementation and evidence limits](methodology/P1_IMPLEMENTATION.md).
+
 ## Four systems, independent authority
 
 | System | Responsibility |
