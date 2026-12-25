@@ -1,4 +1,4 @@
-﻿import unittest
+import unittest
 from test_service_intake import IntakeTests
 from opportunities import opportunities
 class OpportunityTests(unittest.TestCase):
@@ -16,4 +16,12 @@ class OpportunityTests(unittest.TestCase):
         with self.assertRaises(ValueError):opportunities(i,[],tasks,mapping)
         tasks["A"]=dict(t,prerequisites=["missing"])
         with self.assertRaises(ValueError):opportunities(i,[],tasks,mapping)
+    def test_unverified_pass(self):
+        i=IntakeTests().fixture()
+        p=i["profile"]
+        row=dict(requirement="CR-01",scope_id=i["scope_id"],capability_id=p["id"],revision=p["revision"],verdict="PASS",evidence_ref="unverified",finding="declared")
+        t=dict(operation="inspect",owner_role="owner",artifact="record",acceptance="review",prerequisites=[])
+        r=opportunities(i,[row],{"A":t},{"A":{"common_requirements":["CR-01","CR-06"]}})
+        self.assertEqual(r["tasks"][0]["required_actions"],{"CR-01":"VERIFY_DECLARATION","CR-06":"COLLECT_EVIDENCE"})
+        self.assertFalse(r["implementation_authorized"])
 if __name__=="__main__":unittest.main()
