@@ -11,3 +11,4 @@ jobs:
       - run: python scripts/check_portal.py
       - run: python scripts/check_common_architecture.py
       - run: python scripts/check_builder.py
+      - run: python scripts/test_service_intake.py
