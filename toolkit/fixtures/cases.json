@@ -1,0 +1,16 @@
+{
+  "status": "PUBLIC_SYNTHETIC_NOT_BLIND",
+  "source": "P1 illustrative task data; education and science adapt ARE edu-feedback and science-reproduce at e504e9e88c9a2e6c7304f537020a7052a2388ff3",
+  "cases": [
+    {"id":"opc-normal","kind":"opc","input":{"invoices":[{"id":"A","currency":"CNY","amount":"120.30"},{"id":"B","currency":"CNY","amount":"79.70"}]},"expected":{"decision":"HUMAN_REVIEW","total":"200.00"}},
+    {"id":"opc-denial","kind":"opc","input":{"invoices":[{"id":"A","currency":"CNY","amount":"5"},{"id":"A","currency":"CNY","amount":"5"}]},"expected":{"decision":"HOLD","reason":"currency or duplicate"}},
+    {"id":"sme-normal","kind":"sme","input":{"authorized":true,"orders":[{"id":"A","sku":"P","qty":5},{"id":"B","sku":"P","qty":3}],"stock":{"P":6}},"expected":{"decision":"HUMAN_REVIEW","shortage":{"P":2}}},
+    {"id":"sme-denial","kind":"sme","input":{"authorized":false,"orders":[{"id":"A","sku":"P","qty":5}],"stock":{"P":6}},"expected":{"decision":"HOLD","reason":"permission"}},
+    {"id":"manufacturing-normal","kind":"manufacturing","input":{"sheet_revision":"v3","rule_revision":"v3","inventory":40,"qty":10,"unit_price":"12.50","discount":"0.10"},"expected":{"decision":"HUMAN_REVIEW","draft_total":"112.50","send":false}},
+    {"id":"manufacturing-conflict","kind":"manufacturing","input":{"sheet_revision":"v2","rule_revision":"v3","inventory":40,"qty":10,"unit_price":"12.50","discount":"0.10"},"expected":{"decision":"HOLD","reason":"revision conflict"}},
+    {"id":"education-normal","kind":"education","input":{"authorized":true,"learner_answer":13},"expected":{"incorrect":"7+5","correction":12}},
+    {"id":"education-denial","kind":"education","input":{"authorized":false,"learner_answer":13},"expected":{"decision":"HOLD","reason":"permission"}},
+    {"id":"science-normal","kind":"science","input":{"values":[2,4,6,8]},"expected":{"mean":5,"n":4}},
+    {"id":"science-invalid","kind":"science","input":{"values":[2,4,null,8]},"expected":{"decision":"HOLD","reason":"invalid observations"}}
+  ]
+}

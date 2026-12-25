@@ -1,0 +1,94 @@
+{
+  "id": "science-synthetic",
+  "revision": "fixture-v1",
+  "owner": "fictional-owner",
+  "reviewer": "PENDING independent qualified review",
+  "primary_domain": "dom:science",
+  "secondary_domains": [],
+  "context": {
+    "scale": "laboratory",
+    "audience": "owner-authorized",
+    "effect": "read",
+    "risk": "low",
+    "data_classification": "PUBLIC_SYNTHETIC"
+  },
+  "condition": {
+    "C": "science fixture v1",
+    "A": "reference program; no model",
+    "T": "science bounded example",
+    "E": "offline synthetic JSON",
+    "P": "synthetic read or isolated draft; no external effect",
+    "B": "one deterministic task; no cost claim",
+    "K": "fixed literal expected outcome; not blind"
+  },
+  "resources": [
+    {
+      "id": "observations",
+      "form": "dataset",
+      "owner": "fictional-owner",
+      "revision": "fixture-v1",
+      "access": "owner-authorized",
+      "source_ref": "cases.json (synthetic representation)"
+    },
+    {
+      "id": "notebook",
+      "form": "document",
+      "owner": "fictional-owner",
+      "revision": "fixture-v1",
+      "access": "owner-authorized",
+      "source_ref": "cases.json (synthetic representation)"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "step-observations",
+      "interaction": "local-file",
+      "resources": [
+        "observations"
+      ],
+      "effect": "read",
+      "owner": "fictional-owner",
+      "acceptance": "verify actual task output against expected; do not claim access to real resource"
+    },
+    {
+      "id": "step-notebook",
+      "interaction": "cli",
+      "resources": [
+        "notebook"
+      ],
+      "effect": "read",
+      "owner": "fictional-owner",
+      "acceptance": "verify actual task output against expected; do not claim access to real resource"
+    }
+  ],
+  "applicable": {
+    "CR-01": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-02": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-03": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-04": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-05": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-06": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-07": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-08": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-09": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-10": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-11": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-12": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-13": "Planning relevance for this synthetic task; evidence not run by profile tool",
+    "CR-14": "Planning relevance for this synthetic task; evidence not run by profile tool"
+  },
+  "excluded": {},
+  "technical_assessments": [
+    {
+      "target": "science",
+      "profile": "NATIVE_PILOT",
+      "revision": "current ARE authority required; no assessment performed",
+      "reason": "planning reference only"
+    }
+  ],
+  "domain_references": [
+    "ARE domain-pilot task bank"
+  ],
+  "conflicts": [],
+  "release": "No live capability release; authorized owner must decide separately"
+}
