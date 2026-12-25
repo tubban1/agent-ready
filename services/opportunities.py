@@ -2,10 +2,12 @@
 from diagnosis_report import build_report
 from intake import require, text
 
-def opportunities(intake, observations, tasks, crosswalk):
+def opportunities(intake, observations, tasks, crosswalk, task_scope=None):
     report=build_report(intake,observations)
     require(isinstance(tasks,dict) and isinstance(crosswalk,dict) and set(tasks)==set(crosswalk),"catalog mismatch")
     gaps={r["requirement"]:r["declared_verdict"] for r in report["findings"] if r["declared_verdict"]!="PASS" or not r["verified"]}
+    require(task_scope is None or (isinstance(task_scope,dict) and set(task_scope)==set(tasks) and all(v in ("APPLICABLE","EXCLUDED","UNKNOWN") for v in task_scope.values())), "task applicability partition required")
+    scope=task_scope if task_scope is not None else dict.fromkeys(tasks,"UNKNOWN")
     critical={"CR-06","CR-09","CR-13"}
     selected={}
     visiting=set()
@@ -13,6 +15,7 @@ def opportunities(intake, observations, tasks, crosswalk):
         require(key in tasks,"unknown prerequisite")
         require(key not in visiting,"dependency cycle")
         if key in selected:return
+        require(scope[key]=="APPLICABLE","dependency applicability unresolved or excluded")
         visiting.add(key)
         t=tasks[key]; m=crosswalk[key]
         require(all(text(t.get(k)) for k in ("operation","owner_role","artifact","acceptance")),"incomplete task")
@@ -24,8 +27,8 @@ def opportunities(intake, observations, tasks, crosswalk):
                        "required_actions":{c:{"PASS":"VERIFY_DECLARATION","FAIL":"CONFIRM_FAILURE_BEFORE_REMEDIATION","UNKNOWN":"COLLECT_EVIDENCE","BLOCKED":"RESOLVE_BLOCKER"}[gaps[c]] for c in matches},"status":"CANDIDATE_REVIEW_REQUIRED","implementation_authorized":False}
         visiting.remove(key)
     for key in sorted(tasks):
-        if set(crosswalk[key]["common_requirements"]) & set(gaps):add(key)
+        if scope[key]=="APPLICABLE" and set(crosswalk[key]["common_requirements"]) & set(gaps):add(key)
     return {"scope_id":report["scope_id"],"capability_id":report["capability_id"],"diagnosis_sha256":report["input_sha256"],
-            "status":"DRAFT","implementation_authorized":False,"tasks":list(selected.values()),
+            "status":"DRAFT","implementation_authorized":False,"tasks":list(selected.values()),"task_applicability":scope,"pending_task_review":sorted(k for k in tasks if scope[k]=="UNKNOWN"),
             "unmapped_requirements":sorted(set(gaps)-{c for t in selected.values() for c in t["matched_requirements"]}),
             "limitations":"Candidate crosswalk only. Unknowns require evidence, not automatic remediation; review task relevance and dependencies before approval."}
