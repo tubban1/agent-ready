@@ -15,3 +15,6 @@
 Run `python scripts/check_builder.py`. Five composed inventories, four HOLD controls, five invalid input rejections, ten actual public-synthetic reference-program task results (six enterprise, four education/science); expected and actual outputs printed for review. This is not an Agent experiment or independent scientific evidence. Expected results were authored in the same implementation round; the oracle is a separate literal expected-value file, not blind or independently adjudicated. Metadata such as ERP, physical stock and person-service are fictional; the fixture does not exercise the real interfaces. Preserve misses and real Agent outcomes in their own original ledgers if executed.
 
 Real Agent assessment and real owner-authorized trials need separate run IDs, model/host/version, actual allowed access, frozen task/expected values with full planned denominators, traces, conflict/authorization and independent review. No customer was recruited or authorized by this document. Do not infer business value or readiness from passing fixture checks. ARE original research evidence remains untouched.
+
+## Actual Agent follow-up
+See [separate exploratory execution receipt](../audits/2026-12-25-P1-AGENT-RECEIPT.md) for the one authorized Codex session with 10 public synthetic cases and recorded limitations. No real enterprise or independent scientific claim.
