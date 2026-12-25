@@ -14,3 +14,9 @@ jobs:
       - run: python scripts/test_service_intake.py
       - run: python scripts/test_diagnosis_report.py
       - run: python scripts/test_opportunities.py
+      - uses: actions/checkout@v4
+        with:
+          repository: tubban1/agent-ready-enterprise
+          ref: 3a038c8c2db38ea6069ed30645b38fe58220fa19
+          path: aent-catalog
+      - run: python scripts/check_aent_integration.py aent-catalog
