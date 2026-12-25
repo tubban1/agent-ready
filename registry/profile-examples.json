@@ -1,0 +1,272 @@
+{
+  "status": "RESEARCH_CANDIDATE_ILLUSTRATIVE_ONLY",
+  "version": "0.1",
+  "profiles": [
+    {
+      "id": "P-EX-01",
+      "status": "ILLUSTRATIVE_NOT_RUN",
+      "primary_domain": "dom:enterprise",
+      "secondary_domains": [],
+      "resource_forms": [
+        "document",
+        "tabular-file"
+      ],
+      "interactions": [
+        "local-file",
+        "manual"
+      ],
+      "context": {
+        "audience": "owner-authorized",
+        "effect": "read",
+        "risk": "low"
+      },
+      "applicable": [
+        "CR-01",
+        "CR-02",
+        "CR-03",
+        "CR-04",
+        "CR-06",
+        "CR-07",
+        "CR-08",
+        "CR-09",
+        "CR-10",
+        "CR-11",
+        "CR-12",
+        "CR-13"
+      ],
+      "excluded": {
+        "CR-05": "Illustrative single isolated task excludes cross-capability handoff and composition; recheck on change.",
+        "CR-14": "Illustrative single isolated task excludes cross-capability handoff and composition; recheck on change."
+      },
+      "undetermined": [],
+      "technical_assessment": "none: no technical assessment claimed",
+      "decision": "NOT_RUN",
+      "conflict": false
+    },
+    {
+      "id": "P-EX-02",
+      "status": "ILLUSTRATIVE_NOT_RUN",
+      "primary_domain": "dom:enterprise",
+      "secondary_domains": [
+        "dom:manufacturing",
+        "dom:commerce"
+      ],
+      "resource_forms": [
+        "document",
+        "tabular-file",
+        "database",
+        "person-service",
+        "physical-resource"
+      ],
+      "interactions": [
+        "local-file",
+        "api",
+        "gui",
+        "manual"
+      ],
+      "context": {
+        "audience": "restricted",
+        "effect": "draft",
+        "risk": "elevated"
+      },
+      "applicable": [
+        "CR-01",
+        "CR-02",
+        "CR-03",
+        "CR-04",
+        "CR-05",
+        "CR-06",
+        "CR-07",
+        "CR-08",
+        "CR-09",
+        "CR-11",
+        "CR-12",
+        "CR-13",
+        "CR-14"
+      ],
+      "excluded": {},
+      "undetermined": [
+        "CR-10"
+      ],
+      "technical_assessment": "NATIVE_PILOT: candidate scoped ERP target, not a verdict",
+      "decision": "NOT_RUN",
+      "conflict": false
+    },
+    {
+      "id": "P-EX-03",
+      "status": "ILLUSTRATIVE_NOT_RUN",
+      "primary_domain": "dom:education",
+      "secondary_domains": [
+        "dom:enterprise",
+        "dom:manufacturing"
+      ],
+      "resource_forms": [
+        "document",
+        "digital-service",
+        "person-service"
+      ],
+      "interactions": [
+        "local-file",
+        "gui",
+        "manual"
+      ],
+      "context": {
+        "audience": "restricted",
+        "effect": "draft",
+        "risk": "moderate"
+      },
+      "applicable": [
+        "CR-01",
+        "CR-02",
+        "CR-03",
+        "CR-04",
+        "CR-05",
+        "CR-06",
+        "CR-07",
+        "CR-08",
+        "CR-09",
+        "CR-10",
+        "CR-11",
+        "CR-12",
+        "CR-13"
+      ],
+      "excluded": {},
+      "undetermined": [
+        "CR-14"
+      ],
+      "technical_assessment": "NATIVE_PILOT: only if separately scoped digital target",
+      "decision": "NOT_RUN",
+      "conflict": false
+    },
+    {
+      "id": "P-EX-04",
+      "status": "ILLUSTRATIVE_NOT_RUN",
+      "primary_domain": "dom:science",
+      "secondary_domains": [],
+      "resource_forms": [
+        "dataset",
+        "physical-resource",
+        "document"
+      ],
+      "interactions": [
+        "local-file",
+        "cli"
+      ],
+      "context": {
+        "audience": "restricted",
+        "effect": "read",
+        "risk": "moderate"
+      },
+      "applicable": [
+        "CR-01",
+        "CR-02",
+        "CR-03",
+        "CR-04",
+        "CR-06",
+        "CR-07",
+        "CR-08",
+        "CR-09",
+        "CR-10",
+        "CR-11",
+        "CR-12",
+        "CR-13"
+      ],
+      "excluded": {},
+      "undetermined": [
+        "CR-05",
+        "CR-14"
+      ],
+      "technical_assessment": "NATIVE_PILOT: candidate CLI boundary",
+      "decision": "NOT_RUN",
+      "conflict": false
+    },
+    {
+      "id": "P-EX-05",
+      "status": "ILLUSTRATIVE_NOT_RUN",
+      "primary_domain": "dom:government",
+      "secondary_domains": [
+        "dom:city"
+      ],
+      "resource_forms": [
+        "document",
+        "digital-service",
+        "person-service"
+      ],
+      "interactions": [
+        "local-file",
+        "web",
+        "manual"
+      ],
+      "context": {
+        "audience": "public",
+        "effect": "read",
+        "risk": "low"
+      },
+      "applicable": [
+        "CR-01",
+        "CR-02",
+        "CR-03",
+        "CR-04",
+        "CR-06",
+        "CR-07",
+        "CR-08",
+        "CR-09",
+        "CR-10",
+        "CR-11",
+        "CR-12",
+        "CR-13",
+        "CR-14"
+      ],
+      "excluded": {},
+      "undetermined": [
+        "CR-05"
+      ],
+      "technical_assessment": "none: public information task, no engineering assessment claimed",
+      "decision": "NOT_RUN",
+      "conflict": false
+    },
+    {
+      "id": "P-EX-06",
+      "status": "ILLUSTRATIVE_NOT_RUN",
+      "primary_domain": "dom:household",
+      "secondary_domains": [],
+      "resource_forms": [
+        "document",
+        "digital-service",
+        "person-service"
+      ],
+      "interactions": [
+        "local-file",
+        "gui",
+        "manual"
+      ],
+      "context": {
+        "audience": "private",
+        "effect": "draft",
+        "risk": "moderate"
+      },
+      "applicable": [
+        "CR-01",
+        "CR-02",
+        "CR-03",
+        "CR-04",
+        "CR-05",
+        "CR-06",
+        "CR-07",
+        "CR-08",
+        "CR-09",
+        "CR-10",
+        "CR-11",
+        "CR-12",
+        "CR-13"
+      ],
+      "excluded": {},
+      "undetermined": [
+        "CR-14"
+      ],
+      "technical_assessment": "none: private planning task, no engineering assessment claimed",
+      "decision": "NOT_RUN",
+      "conflict": false
+    }
+  ]
+}

@@ -15,6 +15,14 @@ Official public portal: [agentready.world2.co](https://agentready.world2.co).
 - [Builder toolkit](methodology/BUILDER_TOOLKIT.md) — local files, public capabilities, private integrations, templates and examples.
 - [Positioning audit and action backlog](audits/2026-12-25-POSITIONING-AUDIT.md) — traceable review of ARE, AEnt, portal and MCP.
 
+## Shared architecture — research candidates
+
+- [Cross-domain audit (P0.1)](audits/2026-12-25-COMMON-ARCHITECTURE-AUDIT.md): source lock and overlap audit across the three repositories.
+- [Common requirements (P0.2)](methodology/COMMON_REQUIREMENTS.md) · [Concept model (P0.3)](methodology/COMMON_CONCEPT_MODEL.md) · [Conditional readiness (P0.4)](methodology/CONDITIONAL_READINESS.md).
+- [Composable Profile (P0.5)](methodology/PROFILE_SPECIFICATION.md) · [Responsibility and reuse (P0.6)](methodology/RESPONSIBILITY_MATRIX.md).
+
+A capability/task may span documents, systems, people and physical resources; composition is not an enterprise classification. These planning indices do not change ARE's current evidence profiles, declare readiness or confer permission.
+
 ## Four systems, independent authority
 
 | System | Responsibility |

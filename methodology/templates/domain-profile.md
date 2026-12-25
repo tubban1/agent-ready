@@ -6,7 +6,9 @@
 - Target capability builders, task patterns, audience:
 - Research questions and exclusions; overlap and delegation to ARE/other domains:
 - Source revisions; ARE technical profile mapping where applicable:
-- Local/file-first path, public description path, restricted connected path:
+- Planning composition (see [Profile specification](../PROFILE_SPECIFICATION.md)): capability/task IDs; resource forms (multiple), interaction modes (multiple), audience, data class, effects/risk, scale/role if material; dependencies:
+- Shared CR IDs: applicable / excluded with rationale / undetermined; distinct domain-specific IDs, technical target/profile/version or reason none; evidence references and conflict/hold decision:
+- Local/file-first path, public description path, restricted connected path (may coexist; not enterprise types):
 - Data classes, permission/effects/risks and qualified human oversight:
 - Seven-stage implementation activities and outputs:
 - Candidate assessment items, applicability, evidence requirements, unknown/blocked handling:
