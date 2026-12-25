@@ -9,3 +9,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/check_portal.py
+      - run: python scripts/check_common_architecture.py

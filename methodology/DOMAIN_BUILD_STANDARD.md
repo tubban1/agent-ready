@@ -20,6 +20,10 @@ Retain the upstream multi-axis [domain registry](https://github.com/tubban1/agen
 
 Case cross-axes: training in a manufacturer = Enterprise owner with Education/manufacturing tags unless education-specific research is primary. Public procurement = government owner with commerce tag. A dataset = technical DATA target plus Science overlay where research provenance matters.
 
+## Composable profiles (candidate clarification)
+
+For the planning composition, use [shared requirement IDs](COMMON_REQUIREMENTS.md), [concept model](COMMON_CONCEPT_MODEL.md), [conditional readiness](CONDITIONAL_READINESS.md) and [Profile specification](PROFILE_SPECIFICATION.md). Domain tags, resource forms, interaction modes and context are independent; a single task or enterprise may combine all forms. Apply current ARE assessment profiles separately. Existing D0–D3 gates here are domain dossier/delivery gates, distinct from ARE ecosystem research D0–D5 and AEnt descriptive M0–M5. See [responsibility and reuse](RESPONSIBILITY_MATRIX.md).
+
 ## Required dossier and ownership
 
 Use [domain profile template](templates/domain-profile.md). Logical artifacts may be combined in one README for a small domain, expanded when evidence warrants; no placeholder repository factory.
