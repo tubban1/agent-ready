@@ -1,0 +1,13 @@
+id,asset,source,rights_holder,basis,reviewer,next_evidence
+AR01,公共方法与模板,umbrella/methodology,unknown,unresolved,维护人,逐文件作者及引用授权
+AR02,工具与门户,umbrella/toolkit+portal,unknown,unresolved,发布人,依赖字体图片和代码清单
+ARE01,适用根许可的软件及随附文档,ARE/LICENSE,contributors,MIT,ARE维护人,保留版权和许可全文并核对单独声明
+ARE02,研究数据与外部样本,ARE/benchmark,unknown,unresolved,研究负责人,逐数据集授权与公开范围
+AE01,企业操作手册与模板,AEnt/README.md,unknown,unresolved,领域负责人,原创与引用分离并核实再许可
+AE02,服务代码和打包依赖,AEnt/runtime+package.json,unknown,unresolved,发布人,版本锁定及第三方通知
+BR01,名称标志和伙伴徽章,brand,unknown,unresolved,品牌负责人,检索记录及设计权属
+BR02,域名和服务账号,operations,unknown,unresolved,运维,登记主体续费控制与交接记录
+CO01,拟建付费教材及专业工具,proposed,unknown,unresolved,运营主体,职务委托成果和使用授权
+DA01,客户文件订单及衍生统计,customer,unknown,restricted,数据负责人,按目的签署授权和删除记录
+EX01,World2和OWL参考实现,external,unknown,unresolved,集成人,独立许可与服务协议
+PT01,拟申请专利及技术秘密候选,proposed,unknown,unresolved,权利负责人,发明归属公开时间与保密范围
